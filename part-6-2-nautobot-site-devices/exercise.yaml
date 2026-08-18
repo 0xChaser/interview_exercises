@@ -1,0 +1,13 @@
+formatVersion: 1
+name: Part 6.2 — Nautobot devices of one site
+language: python
+runtime: python-3.14
+entrypoint: main.py
+difficulty: HARD
+maxScore: 15
+tags:
+  - python
+  - part-6
+networkPolicy: EGRESS
+environmentServices:
+  - nautobot

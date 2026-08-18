@@ -1,0 +1,10 @@
+formatVersion: 1
+name: Part 5.5 — Linting
+language: python
+runtime: python-3.14
+entrypoint: main.py
+difficulty: MEDIUM
+maxScore: 10
+tags:
+  - python
+  - part-5

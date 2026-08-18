@@ -1,0 +1,10 @@
+formatVersion: 1
+name: Part 1.3 — Common elements
+language: python
+runtime: python-3.14
+entrypoint: main.py
+difficulty: EASY
+maxScore: 10
+tags:
+  - python
+  - part-1

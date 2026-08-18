@@ -1,0 +1,10 @@
+formatVersion: 1
+name: Part 4.3 — DRY violation
+language: python
+runtime: python-3.14
+entrypoint: main.py
+difficulty: MEDIUM
+maxScore: 10
+tags:
+  - python
+  - part-4

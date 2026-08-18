@@ -1,0 +1,10 @@
+formatVersion: 1
+name: Part 2.1 — Vehicle and Car
+language: python
+runtime: python-3.14
+entrypoint: main.py
+difficulty: EASY
+maxScore: 10
+tags:
+  - python
+  - part-2

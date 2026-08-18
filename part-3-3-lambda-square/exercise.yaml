@@ -1,0 +1,10 @@
+formatVersion: 1
+name: Part 3.3 — Lambda square
+language: python
+runtime: python-3.14
+entrypoint: main.py
+difficulty: EASY
+maxScore: 5
+tags:
+  - python
+  - part-3
